@@ -32,6 +32,6 @@
     "not dead"
   ],
   "overrides": {
-    "js-beautify": "^2.0.3"
+    "js-beautify": "^2.1.0"
   }
 }
